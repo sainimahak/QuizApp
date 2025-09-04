@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "question": "Which HTML tag is used to define an unordered list?",
+    "options": [
+      "<ol>",
+      "<ul>",
+      "<li>",
+      "<list>"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "What does CSS stand for?",
+    "options": [
+      "Computer Style Sheets",
+      "Cascading Style Sheets",
+      "Creative Style System",
+      "Colorful Style Sheets"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 3,
+    "question": "Inside which HTML element do we put the JavaScript?",
+    "options": [
+      "<js>",
+      "<javascript>",
+      "<script>",
+      "<scripting>"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": 4,
+    "question": "Which array method creates a new array with results of calling a function for every array element?",
+    "options": [
+      "forEach()",
+      "map()",
+      "filter()",
+      "reduce()"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 5,
+    "question": "In React, what hook is used to manage local component state?",
+    "options": [
+      "useFetch",
+      "useEffect",
+      "useState",
+      "useMemo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "Which HTTP method is typically used to update an existing resource?",
+    "options": [
+      "GET",
+      "POST",
+      "DELETE",
+      "PUT"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": 7,
+    "question": "What is the output of 'typeof null' in JavaScript?",
+    "options": [
+      "'object'",
+      "'null'",
+      "'undefined'",
+      "'number'"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 8,
+    "question": "Which command starts a Vite development server?",
+    "options": [
+      "npm run start",
+      "npm run dev",
+      "npm run serve",
+      "npm run preview"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 9,
+    "question": "What does the 'flex' utility in Tailwind control by default?",
+    "options": [
+      "display: flex",
+      "flex-direction: column",
+      "justify-content: center",
+      "align-items: center"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 10,
+    "question": "Which React Router component is used to navigate programmatically?",
+    "options": [
+      "Link",
+      "NavLink",
+      "useNavigate",
+      "Outlet"
+    ],
+    "correctIndex": 2
+  }
+]
